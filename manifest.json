@@ -1,0 +1,90 @@
+{
+  "name": "جائز العباسي للمحاسبة — مطابقة حسابات الموزعين",
+  "short_name": "جائز العباسي",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "ar",
+  "dir": "rtl",
+  "background_color": "#090706",
+  "theme_color": "#090706",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "description": "مطابقة حسابات الموزعين للذهب والمجوهرات — يعمل دون اتصال",
+  "categories": [
+    "finance",
+    "business",
+    "productivity"
+  ],
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "prefer_related_applications": false,
+  "shortcuts": [
+    {
+      "name": "التنبيهات والمركز المالي",
+      "short_name": "الملخص",
+      "url": "./index.html#tab=dashboard",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "دفتر اليومية",
+      "short_name": "الحركات",
+      "url": "./index.html#tab=transactions",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "المطابقة",
+      "short_name": "المطابقة",
+      "url": "./index.html#tab=reconciliation",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "النسخ الاحتياطي",
+      "short_name": "نسخ",
+      "url": "./index.html#tab=backup",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
